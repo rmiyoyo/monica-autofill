@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Monica Autofill settings</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { max-width: 560px; margin: 0 auto; padding: 20px 16px 40px; }
+    section { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <h1>Monica Autofill settings</h1>
+  <p class="muted">Your details stay in this browser. They are only sent to the server below when you ask for drafted answers.</p>
+
+  <section>
+    <h2>Connect a Monica account</h2>
+    <p class="muted">Get a key from <a id="key-page" target="_blank" rel="noopener"></a>, then paste it here. Your profile and CV fill in from your account.</p>
+    <label for="server">Server</label>
+    <input id="server" type="url">
+    <label for="key">Key</label>
+    <input id="key" type="password" autocomplete="off">
+    <div class="actions">
+      <button id="connect">Connect and import</button>
+      <button id="disconnect" class="plain">Disconnect</button>
+    </div>
+    <p id="connect-status"></p>
+  </section>
+
+  <section>
+    <h2>Your details</h2>
+    <p class="muted">Used to fill forms. Edit them here, or import them from your account above.</p>
+    <form id="profile"></form>
+    <div class="actions">
+      <button id="save">Save details</button>
+    </div>
+    <p id="save-status"></p>
+  </section>
+
+  <script src="api.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

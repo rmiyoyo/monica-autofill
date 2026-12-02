@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Monica Autofill</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { width: 360px; padding: 12px 14px; }
+  </style>
+</head>
+<body>
+  <h1>Monica Autofill</h1>
+  <p id="who" class="muted"></p>
+
+  <div class="actions">
+    <button id="fill">Fill this page</button>
+    <button id="settings" class="plain">Settings</button>
+  </div>
+  <p id="status"></p>
+
+  <section id="left-section" class="hidden">
+    <h2>Left for you</h2>
+    <div id="left"></div>
+  </section>
+
+  <section id="questions-section" class="hidden">
+    <h2>Questions on this page</h2>
+    <p id="questions-note" class="muted"></p>
+    <div id="questions"></div>
+    <div class="actions">
+      <button id="draft">Draft answers from my CV</button>
+      <button id="use" class="hidden">Fill these answers</button>
+    </div>
+  </section>
+
+  <p class="muted">Autofill never submits a form. Check every field, then submit it yourself.</p>
+
+  <script src="api.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

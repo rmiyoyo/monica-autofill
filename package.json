@@ -1,0 +1,21 @@
+{
+  "name": "monica-autofill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension for Chrome and Firefox that fills job application forms from your details and drafts answers from your CV, without ever submitting.",
+  "license": "MIT",
+  "author": "Raphael Miyoyo",
+  "scripts": {
+    "test": "node --test",
+    "pack": "node scripts/pack.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": ["autofill", "job-application", "browser-extension", "chrome", "firefox", "kenya"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rmiyoyo/monica-autofill.git"
+  },
+  "homepage": "https://monicahr.com/me/autofill/"
+}

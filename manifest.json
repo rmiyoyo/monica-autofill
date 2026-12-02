@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Monica Autofill",
+  "version": "0.1.0",
+  "description": "Fills job application forms from your details and drafts answers from your CV. You check every field and submit yourself.",
+  "homepage_url": "https://github.com/rmiyoyo/monica-autofill",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_title": "Monica Autofill",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "options_ui": {
+    "page": "src/options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "autofill@monicahr.com",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": ["websiteContent"]
+      }
+    }
+  }
+}
